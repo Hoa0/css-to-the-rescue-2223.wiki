@@ -55,9 +55,6 @@ body:has(:checked) div:nth-of-type(6) {
 
 Het verkennen van de kracht van CSS-animatie heeft me nieuwe inzichten gegeven over hoe ik visuele effecten en interactieve elementen kan creëren op webpagina's. Ik begin animeren beter te begrijpen, ook hoe je `@keyframes` moet definieren en dat je de verschillende stijl mee kan geven. Hiermee kan je controles op transformaties van een element meegeven. Met weinig opties meegeven ging mij goed af zoals bij de vuurpijl, helaas bij het experimenteren van vuurwerk ging dat iets minder. Zoals je kan zien onder dit plaatje, is er eentje redelijk gelukt en de ander totaal niet....
 
-<img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/wk4-1.png" width="400">
-
-<img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/wk4-2.png" width="400">
 
 ## Neem wijzigingen aan je 1e plan op.
 

@@ -1,8 +1,8 @@
 ## Het eindresultaat
 
-<img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/wk4-1.png" width="400">
+<img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/wk4-1.png" width="400" display="none">
 
-<img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/wk4-2.png" width="400">
+<img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/wk4-2.png" width="400" display="none">
 
 ## Wat ging er soepel, wat was lastig en waar ben je trots op?
 

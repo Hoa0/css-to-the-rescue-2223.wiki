@@ -1,8 +1,10 @@
 # Voortgang
 
 <img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/svg-waves.png" width="600">
+> Mislukt .... golven animatie
 
 <img src="https://github.com/Hoa0/css-to-the-rescue-2223/blob/main/firework/imgWiki/vuurpijl.png" width="600">
+> Status van deze week: vuurpijl en achtergrond kleuren
 
 ## Wat ging er soepel en wat was lastig?
 

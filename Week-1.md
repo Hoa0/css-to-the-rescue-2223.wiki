@@ -1,5 +1,3 @@
-# Week proces CTTR
-
 # Kennismakingsoefening
 
 [Bekijk demo - codepen](https://codepen.io/hoa0/pen/abjryVb?editors=1100) <br>
